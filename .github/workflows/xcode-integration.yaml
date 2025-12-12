@@ -73,7 +73,7 @@ jobs:
         echo ""
 
     - name: Cache DerivedData, SPM dependencies, and SwiftPM
-      uses: actions/cache@v4
+      uses: actions/cache@v5
       with:
         path: |
           ~/Library/Developer/Xcode/DerivedData
